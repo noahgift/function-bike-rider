@@ -222,3 +222,6 @@ gcloud functions call translate-wikipedia --data '{"entity":"google", "sentences
 
 
 
+<!-- FUNNEL-001 footer: replace function-bike-rider with the repo name -->
+---
+📚 **Learn this hands-on:** [Pragmatic AI Labs courses on Coursera](https://www.coursera.org/partners/pragmatic-ai-labs?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=function-bike-rider) · ✉ [Free newsletter](https://ds500.paiml.com/mailing?utm_source=github&utm_medium=readme&utm_campaign=funnel_2026q4&utm_content=function-bike-rider)
